@@ -21,8 +21,6 @@
 
 #### 💼 Work Experience
 
-> 📄 [What I did at Meituan →](https://github.com/cookies-an/cookies-an/blob/main/meituan.md) · [EN](https://github.com/cookies-an/cookies-an/blob/main/meituan.en.md)
-
 <p>
 <strong>Tencent</strong> -- <code>Test Development Engineer</code> -- <code>2026.09 to present</code><br/>
 <strong>Pacvue</strong> -- <code>Test Development Engineer</code> -- <code>2026.08 to 2026.09</code><br/>
@@ -50,6 +48,8 @@
 
 - 🌐 **[Lingxi-translate](https://github.com/cookies-an/Lingxi-translate)** — `JavaScript` `MV3`<br/>
   Select-to-translate Chrome extension. Eight free engines behind one interface with automatic failover. Zero runtime dependencies, no server of mine in the path.
+- 🧰 **[CookieTools](https://github.com/cookies-an/cookieTools)** — `Electron` `JavaScript` `Plugin System`<br/>
+  Local desktop launcher with hotkey-driven search and plugins. Plugins are plain HTML/JS pages calling sandboxed desktop APIs via `window.ct` for clipboard, notifications, files and storage, with optional Everything-backed file search.
 
 #### 📝 Personal Note
 
